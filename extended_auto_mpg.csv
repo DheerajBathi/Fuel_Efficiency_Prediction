@@ -1,0 +1,755 @@
+mpg,cylinders,displacement,horsepower,weight,acceleration,model year,origin,car name,fuel_type
+18,8,307,130,3504,12,1970,1,chevrolet chevelle malibu,Gasoline
+15,8,350,165,3693,11.5,1970,1,buick skylark 320,LPG
+18,8,318,150,3436,11,1970,1,plymouth satellite,Diesel
+16,8,304,150,3433,12,1970,1,amc rebel sst,Diesel
+17,8,302,140,3449,10.5,1970,1,ford torino,Gasoline
+15,8,429,198,4341,10,1970,1,ford galaxie 500,Gasoline
+14,8,454,220,4354,9,1970,1,chevrolet impala,Gasoline
+14,8,440,215,4312,8.5,1970,1,plymouth fury iii,Diesel
+14,8,455,225,4425,10,1970,1,pontiac catalina,Diesel
+15,8,390,190,3850,8.5,1970,1,amc ambassador dpl,Diesel
+15,8,383,170,3563,10,1970,1,dodge challenger se,Gasoline
+14,8,340,160,3609,8,1970,1,plymouth 'cuda 340,LPG
+15,8,400,150,3761,9.5,1970,1,chevrolet monte carlo,Diesel
+14,8,455,225,3086,10,1970,1,buick estate wagon (sw),Gasoline
+24,4,113,95,2372,15,1970,3,toyota corona mark ii,Gasoline
+22,6,198,95,2833,15.5,1970,1,plymouth duster,Gasoline
+18,6,199,97,2774,15.5,1970,1,amc hornet,Gasoline
+21,6,200,85,2587,16,1970,1,ford maverick,Gasoline
+27,4,97,88,2130,14.5,1970,3,datsun pl510,Gasoline
+26,4,97,46,1835,20.5,1970,2,volkswagen 1131 deluxe sedan,Gasoline
+25,4,110,87,2672,17.5,1970,2,peugeot 504,Diesel
+24,4,107,90,2430,14.5,1970,2,audi 100 ls,Gasoline
+25,4,104,95,2375,17.5,1970,2,saab 99e,Gasoline
+26,4,121,113,2234,12.5,1970,2,bmw 2002,Gasoline
+21,6,199,90,2648,15,1970,1,amc gremlin,Gasoline
+10,8,360,215,4615,14,1970,1,ford f250,Diesel
+10,8,307,200,4376,15,1970,1,chevy c20,Gasoline
+11,8,318,210,4382,13.5,1970,1,dodge d200,Gasoline
+9,8,304,193,4732,18.5,1970,1,hi 1200d,Diesel
+27,4,97,88,2130,14.5,1971,3,datsun pl510,Gasoline
+28,4,140,90,2264,15.5,1971,1,chevrolet vega 2300,Diesel
+25,4,113,95,2228,14,1971,3,toyota corona,Gasoline
+25,4,98,95,2046,19,1971,1,ford pinto,Gasoline
+19,6,232,100,2634,13,1971,1,amc gremlin,LPG
+16,6,225,105,3439,15.5,1971,1,plymouth satellite custom,LPG
+17,6,250,100,3329,15.5,1971,1,chevrolet chevelle malibu,Diesel
+19,6,250,88,3302,15.5,1971,1,ford torino 500,Gasoline
+18,6,232,100,3288,15.5,1971,1,amc matador,Gasoline
+14,8,350,165,4209,12,1971,1,chevrolet impala,Diesel
+14,8,400,175,4464,11.5,1971,1,pontiac catalina brougham,Gasoline
+14,8,351,153,4154,13.5,1971,1,ford galaxie 500,Gasoline
+14,8,318,150,4096,13,1971,1,plymouth fury iii,Gasoline
+12,8,383,180,4955,11.5,1971,1,dodge monaco (sw),Gasoline
+13,8,400,170,4746,12,1971,1,ford country squire (sw),Diesel
+13,8,400,175,5140,12,1971,1,pontiac safari (sw),Gasoline
+18,6,258,110,2962,13.5,1971,1,amc hornet sportabout (sw),Diesel
+22,4,140,72,2408,19,1971,1,chevrolet vega (sw),Gasoline
+19,6,250,100,3282,15,1971,1,pontiac firebird,Gasoline
+18,6,250,88,3139,14.5,1971,1,ford mustang,Diesel
+23,4,122,86,2220,14,1971,1,mercury capri 2000,Gasoline
+28,4,116,90,2123,14,1971,2,opel 1900,LPG
+30,4,79,70,2074,19.5,1971,2,peugeot 304,Diesel
+30,4,88,76,2065,14.5,1971,2,fiat 124b,Diesel
+31,4,71,65,1773,19,1971,3,toyota corolla 1200,Diesel
+35,4,72,69,1613,18,1971,3,datsun 1200,Diesel
+27,4,97,60,1834,19,1971,2,volkswagen model 111,Diesel
+26,4,91,70,1955,20.5,1971,1,plymouth cricket,Gasoline
+24,4,113,95,2278,15.5,1972,3,toyota corona hardtop,Gasoline
+25,4,97.5,80,2126,17,1972,1,dodge colt hardtop,Gasoline
+23,4,97,54,2254,23.5,1972,2,volkswagen type 3,Gasoline
+20,4,140,90,2408,19.5,1972,1,chevrolet vega,Gasoline
+21,4,122,86,2226,16.5,1972,1,ford pinto runabout,Gasoline
+13,8,350,165,4274,12,1972,1,chevrolet impala,Diesel
+14,8,400,175,4385,12,1972,1,pontiac catalina,Gasoline
+15,8,318,150,4135,13.5,1972,1,plymouth fury iii,Gasoline
+14,8,351,153,4129,13,1972,1,ford galaxie 500,Diesel
+17,8,304,150,3672,11.5,1972,1,amc ambassador sst,Gasoline
+11,8,429,208,4633,11,1972,1,mercury marquis,Diesel
+13,8,350,155,4502,13.5,1972,1,buick lesabre custom,Gasoline
+12,8,350,160,4456,13.5,1972,1,oldsmobile delta 88 royale,LPG
+13,8,400,190,4422,12.5,1972,1,chrysler newport royal,Diesel
+19,3,70,97,2330,13.5,1972,3,mazda rx2 coupe,Gasoline
+15,8,304,150,3892,12.5,1972,1,amc matador (sw),Gasoline
+13,8,307,130,4098,14,1972,1,chevrolet chevelle concours (sw),Diesel
+13,8,302,140,4294,16,1972,1,ford gran torino (sw),Diesel
+14,8,318,150,4077,14,1972,1,plymouth satellite custom (sw),Diesel
+18,4,121,112,2933,14.5,1972,2,volvo 145e (sw),Diesel
+22,4,121,76,2511,18,1972,2,volkswagen 411 (sw),Gasoline
+21,4,120,87,2979,19.5,1972,2,peugeot 504 (sw),Gasoline
+26,4,96,69,2189,18,1972,2,renault 12 (sw),Gasoline
+22,4,122,86,2395,16,1972,1,ford pinto (sw),Diesel
+28,4,97,92,2288,17,1972,3,datsun 510 (sw),Diesel
+23,4,120,97,2506,14.5,1972,3,toyouta corona mark ii (sw),Gasoline
+28,4,98,80,2164,15,1972,1,dodge colt (sw),Gasoline
+27,4,97,88,2100,16.5,1972,3,toyota corolla 1600 (sw),Gasoline
+13,8,350,175,4100,13,1973,1,buick century 350,Gasoline
+14,8,304,150,3672,11.5,1973,1,amc matador,Diesel
+13,8,350,145,3988,13,1973,1,chevrolet malibu,Diesel
+14,8,302,137,4042,14.5,1973,1,ford gran torino,Diesel
+15,8,318,150,3777,12.5,1973,1,dodge coronet custom,Gasoline
+12,8,429,198,4952,11.5,1973,1,mercury marquis brougham,Gasoline
+13,8,400,150,4464,12,1973,1,chevrolet caprice classic,Diesel
+13,8,351,158,4363,13,1973,1,ford ltd,Diesel
+14,8,318,150,4237,14.5,1973,1,plymouth fury gran sedan,Diesel
+13,8,440,215,4735,11,1973,1,chrysler new yorker brougham,Diesel
+12,8,455,225,4951,11,1973,1,buick electra 225 custom,Gasoline
+13,8,360,175,3821,11,1973,1,amc ambassador brougham,Gasoline
+18,6,225,105,3121,16.5,1973,1,plymouth valiant,Gasoline
+16,6,250,100,3278,18,1973,1,chevrolet nova custom,Gasoline
+18,6,232,100,2945,16,1973,1,amc hornet,Gasoline
+18,6,250,88,3021,16.5,1973,1,ford maverick,Gasoline
+23,6,198,95,2904,16,1973,1,plymouth duster,Diesel
+26,4,97,46,1950,21,1973,2,volkswagen super beetle,Gasoline
+11,8,400,150,4997,14,1973,1,chevrolet impala,Gasoline
+12,8,400,167,4906,12.5,1973,1,ford country,Diesel
+13,8,360,170,4654,13,1973,1,plymouth custom suburb,Gasoline
+12,8,350,180,4499,12.5,1973,1,oldsmobile vista cruiser,Gasoline
+18,6,232,100,2789,15,1973,1,amc gremlin,Diesel
+20,4,97,88,2279,19,1973,3,toyota carina,Gasoline
+21,4,140,72,2401,19.5,1973,1,chevrolet vega,Gasoline
+22,4,108,94,2379,16.5,1973,3,datsun 610,Gasoline
+18,3,70,90,2124,13.5,1973,3,maxda rx3,Gasoline
+19,4,122,85,2310,18.5,1973,1,ford pinto,Diesel
+21,6,155,107,2472,14,1973,1,mercury capri v6,Diesel
+26,4,98,90,2265,15.5,1973,2,fiat 124 sport coupe,Diesel
+15,8,350,145,4082,13,1973,1,chevrolet monte carlo s,Diesel
+16,8,400,230,4278,9.5,1973,1,pontiac grand prix,Diesel
+29,4,68,49,1867,19.5,1973,2,fiat 128,Gasoline
+24,4,116,75,2158,15.5,1973,2,opel manta,Diesel
+20,4,114,91,2582,14,1973,2,audi 100ls,Gasoline
+19,4,121,112,2868,15.5,1973,2,volvo 144ea,Diesel
+15,8,318,150,3399,11,1973,1,dodge dart custom,Diesel
+24,4,121,110,2660,14,1973,2,saab 99le,Gasoline
+20,6,156,122,2807,13.5,1973,3,toyota mark ii,Gasoline
+11,8,350,180,3664,11,1973,1,oldsmobile omega,Gasoline
+20,6,198,95,3102,16.5,1974,1,plymouth duster,Gasoline
+21,6,200,?,2875,17,1974,1,ford maverick,Diesel
+19,6,232,100,2901,16,1974,1,amc hornet,Diesel
+15,6,250,100,3336,17,1974,1,chevrolet nova,Gasoline
+31,4,79,67,1950,19,1974,3,datsun b210,Gasoline
+26,4,122,80,2451,16.5,1974,1,ford pinto,Gasoline
+32,4,71,65,1836,21,1974,3,toyota corolla 1200,Gasoline
+25,4,140,75,2542,17,1974,1,chevrolet vega,Gasoline
+16,6,250,100,3781,17,1974,1,chevrolet chevelle malibu classic,Gasoline
+16,6,258,110,3632,18,1974,1,amc matador,LPG
+18,6,225,105,3613,16.5,1974,1,plymouth satellite sebring,Gasoline
+16,8,302,140,4141,14,1974,1,ford gran torino,Gasoline
+13,8,350,150,4699,14.5,1974,1,buick century luxus (sw),Diesel
+14,8,318,150,4457,13.5,1974,1,dodge coronet custom (sw),Gasoline
+14,8,302,140,4638,16,1974,1,ford gran torino (sw),LPG
+14,8,304,150,4257,15.5,1974,1,amc matador (sw),LPG
+29,4,98,83,2219,16.5,1974,2,audi fox,Gasoline
+26,4,79,67,1963,15.5,1974,2,volkswagen dasher,Gasoline
+26,4,97,78,2300,14.5,1974,2,opel manta,Gasoline
+31,4,76,52,1649,16.5,1974,3,toyota corona,Gasoline
+32,4,83,61,2003,19,1974,3,datsun 710,Gasoline
+28,4,90,75,2125,14.5,1974,1,dodge colt,Diesel
+24,4,90,75,2108,15.5,1974,2,fiat 128,Gasoline
+26,4,116,75,2246,14,1974,2,fiat 124 tc,Gasoline
+24,4,120,97,2489,15,1974,3,honda civic,Gasoline
+26,4,108,93,2391,15.5,1974,3,subaru,Diesel
+31,4,79,67,2000,16,1974,2,fiat x1.9,Gasoline
+19,6,225,95,3264,16,1975,1,plymouth valiant custom,Gasoline
+18,6,250,105,3459,16,1975,1,chevrolet nova,Gasoline
+15,6,250,72,3432,21,1975,1,mercury monarch,LPG
+15,6,250,72,3158,19.5,1975,1,ford maverick,Gasoline
+16,8,400,170,4668,11.5,1975,1,pontiac catalina,Diesel
+15,8,350,145,4440,14,1975,1,chevrolet bel air,Diesel
+16,8,318,150,4498,14.5,1975,1,plymouth grand fury,Gasoline
+14,8,351,148,4657,13.5,1975,1,ford ltd,Diesel
+17,6,231,110,3907,21,1975,1,buick century,Gasoline
+16,6,250,105,3897,18.5,1975,1,chevroelt chevelle malibu,Diesel
+15,6,258,110,3730,19,1975,1,amc matador,Diesel
+18,6,225,95,3785,19,1975,1,plymouth fury,Gasoline
+21,6,231,110,3039,15,1975,1,buick skyhawk,Gasoline
+20,8,262,110,3221,13.5,1975,1,chevrolet monza 2+2,Diesel
+13,8,302,129,3169,12,1975,1,ford mustang ii,Gasoline
+29,4,97,75,2171,16,1975,3,toyota corolla,Gasoline
+23,4,140,83,2639,17,1975,1,ford pinto,Gasoline
+20,6,232,100,2914,16,1975,1,amc gremlin,Diesel
+23,4,140,78,2592,18.5,1975,1,pontiac astro,Diesel
+24,4,134,96,2702,13.5,1975,3,toyota corona,Gasoline
+25,4,90,71,2223,16.5,1975,2,volkswagen dasher,Gasoline
+24,4,119,97,2545,17,1975,3,datsun 710,Gasoline
+18,6,171,97,2984,14.5,1975,1,ford pinto,Diesel
+29,4,90,70,1937,14,1975,2,volkswagen rabbit,Gasoline
+19,6,232,90,3211,17,1975,1,amc pacer,Diesel
+23,4,115,95,2694,15,1975,2,audi 100ls,Gasoline
+23,4,120,88,2957,17,1975,2,peugeot 504,Diesel
+22,4,121,98,2945,14.5,1975,2,volvo 244dl,Gasoline
+25,4,121,115,2671,13.5,1975,2,saab 99le,Gasoline
+33,4,91,53,1795,17.5,1975,3,honda civic cvcc,Gasoline
+28,4,107,86,2464,15.5,1976,2,fiat 131,Diesel
+25,4,116,81,2220,16.9,1976,2,opel 1900,Diesel
+25,4,140,92,2572,14.9,1976,1,capri ii,Gasoline
+26,4,98,79,2255,17.7,1976,1,dodge colt,Diesel
+27,4,101,83,2202,15.3,1976,2,renault 12tl,Diesel
+17.5,8,305,140,4215,13,1976,1,chevrolet chevelle malibu classic,Diesel
+16,8,318,150,4190,13,1976,1,dodge coronet brougham,Gasoline
+15.5,8,304,120,3962,13.9,1976,1,amc matador,Gasoline
+14.5,8,351,152,4215,12.8,1976,1,ford gran torino,Gasoline
+22,6,225,100,3233,15.4,1976,1,plymouth valiant,Diesel
+22,6,250,105,3353,14.5,1976,1,chevrolet nova,Diesel
+24,6,200,81,3012,17.6,1976,1,ford maverick,Diesel
+22.5,6,232,90,3085,17.6,1976,1,amc hornet,Gasoline
+29,4,85,52,2035,22.2,1976,1,chevrolet chevette,Gasoline
+24.5,4,98,60,2164,22.1,1976,1,chevrolet woody,Diesel
+29,4,90,70,1937,14.2,1976,2,vw rabbit,Diesel
+33,4,91,53,1795,17.4,1976,3,honda civic,Diesel
+20,6,225,100,3651,17.7,1976,1,dodge aspen se,Diesel
+18,6,250,78,3574,21,1976,1,ford granada ghia,Diesel
+18.5,6,250,110,3645,16.2,1976,1,pontiac ventura sj,Gasoline
+17.5,6,258,95,3193,17.8,1976,1,amc pacer d/l,Gasoline
+29.5,4,97,71,1825,12.2,1976,2,volkswagen rabbit,Diesel
+32,4,85,70,1990,17,1976,3,datsun b-210,Diesel
+28,4,97,75,2155,16.4,1976,3,toyota corolla,Gasoline
+26.5,4,140,72,2565,13.6,1976,1,ford pinto,Gasoline
+20,4,130,102,3150,15.7,1976,2,volvo 245,Diesel
+13,8,318,150,3940,13.2,1976,1,plymouth volare premier v8,Gasoline
+19,4,120,88,3270,21.9,1976,2,peugeot 504,Gasoline
+19,6,156,108,2930,15.5,1976,3,toyota mark ii,Diesel
+16.5,6,168,120,3820,16.7,1976,2,mercedes-benz 280s,Diesel
+16.5,8,350,180,4380,12.1,1976,1,cadillac seville,Diesel
+13,8,350,145,4055,12,1976,1,chevy c10,Gasoline
+13,8,302,130,3870,15,1976,1,ford f108,Diesel
+13,8,318,150,3755,14,1976,1,dodge d100,Gasoline
+31.5,4,98,68,2045,18.5,1977,3,honda accord cvcc,Gasoline
+30,4,111,80,2155,14.8,1977,1,buick opel isuzu deluxe,Diesel
+36,4,79,58,1825,18.6,1977,2,renault 5 gtl,Diesel
+25.5,4,122,96,2300,15.5,1977,1,plymouth arrow gs,Diesel
+33.5,4,85,70,1945,16.8,1977,3,datsun f-10 hatchback,Diesel
+17.5,8,305,145,3880,12.5,1977,1,chevrolet caprice classic,Diesel
+17,8,260,110,4060,19,1977,1,oldsmobile cutlass supreme,Gasoline
+15.5,8,318,145,4140,13.7,1977,1,dodge monaco brougham,Gasoline
+15,8,302,130,4295,14.9,1977,1,mercury cougar brougham,Gasoline
+17.5,6,250,110,3520,16.4,1977,1,chevrolet concours,Gasoline
+20.5,6,231,105,3425,16.9,1977,1,buick skylark,LPG
+19,6,225,100,3630,17.7,1977,1,plymouth volare custom,Gasoline
+18.5,6,250,98,3525,19,1977,1,ford granada,Diesel
+16,8,400,180,4220,11.1,1977,1,pontiac grand prix lj,Diesel
+15.5,8,350,170,4165,11.4,1977,1,chevrolet monte carlo landau,Diesel
+15.5,8,400,190,4325,12.2,1977,1,chrysler cordoba,Gasoline
+16,8,351,149,4335,14.5,1977,1,ford thunderbird,Diesel
+29,4,97,78,1940,14.5,1977,2,volkswagen rabbit custom,Gasoline
+24.5,4,151,88,2740,16,1977,1,pontiac sunbird coupe,Gasoline
+26,4,97,75,2265,18.2,1977,3,toyota corolla liftback,Diesel
+25.5,4,140,89,2755,15.8,1977,1,ford mustang ii 2+2,Gasoline
+30.5,4,98,63,2051,17,1977,1,chevrolet chevette,Gasoline
+33.5,4,98,83,2075,15.9,1977,1,dodge colt m/m,Diesel
+30,4,97,67,1985,16.4,1977,3,subaru dl,Gasoline
+30.5,4,97,78,2190,14.1,1977,2,volkswagen dasher,LPG
+22,6,146,97,2815,14.5,1977,3,datsun 810,LPG
+21.5,4,121,110,2600,12.8,1977,2,bmw 320i,Diesel
+21.5,3,80,110,2720,13.5,1977,3,mazda rx-4,Gasoline
+43.1,4,90,48,1985,21.5,1978,2,volkswagen rabbit custom diesel,Gasoline
+36.1,4,98,66,1800,14.4,1978,1,ford fiesta,Diesel
+32.8,4,78,52,1985,19.4,1978,3,mazda glc deluxe,Gasoline
+39.4,4,85,70,2070,18.6,1978,3,datsun b210 gx,LPG
+36.1,4,91,60,1800,16.4,1978,3,honda civic cvcc,LPG
+19.9,8,260,110,3365,15.5,1978,1,oldsmobile cutlass salon brougham,Diesel
+19.4,8,318,140,3735,13.2,1978,1,dodge diplomat,Gasoline
+20.2,8,302,139,3570,12.8,1978,1,mercury monarch ghia,Gasoline
+19.2,6,231,105,3535,19.2,1978,1,pontiac phoenix lj,Diesel
+20.5,6,200,95,3155,18.2,1978,1,chevrolet malibu,Gasoline
+20.2,6,200,85,2965,15.8,1978,1,ford fairmont (auto),Gasoline
+25.1,4,140,88,2720,15.4,1978,1,ford fairmont (man),Diesel
+20.5,6,225,100,3430,17.2,1978,1,plymouth volare,Diesel
+19.4,6,232,90,3210,17.2,1978,1,amc concord,Diesel
+20.6,6,231,105,3380,15.8,1978,1,buick century special,Diesel
+20.8,6,200,85,3070,16.7,1978,1,mercury zephyr,Gasoline
+18.6,6,225,110,3620,18.7,1978,1,dodge aspen,Diesel
+18.1,6,258,120,3410,15.1,1978,1,amc concord d/l,LPG
+19.2,8,305,145,3425,13.2,1978,1,chevrolet monte carlo landau,Gasoline
+17.7,6,231,165,3445,13.4,1978,1,buick regal sport coupe (turbo),Gasoline
+18.1,8,302,139,3205,11.2,1978,1,ford futura,Diesel
+17.5,8,318,140,4080,13.7,1978,1,dodge magnum xe,Diesel
+30,4,98,68,2155,16.5,1978,1,chevrolet chevette,Diesel
+27.5,4,134,95,2560,14.2,1978,3,toyota corona,Diesel
+27.2,4,119,97,2300,14.7,1978,3,datsun 510,Gasoline
+30.9,4,105,75,2230,14.5,1978,1,dodge omni,Gasoline
+21.1,4,134,95,2515,14.8,1978,3,toyota celica gt liftback,Diesel
+23.2,4,156,105,2745,16.7,1978,1,plymouth sapporo,Diesel
+23.8,4,151,85,2855,17.6,1978,1,oldsmobile starfire sx,Diesel
+23.9,4,119,97,2405,14.9,1978,3,datsun 200-sx,Diesel
+20.3,5,131,103,2830,15.9,1978,2,audi 5000,Gasoline
+17,6,163,125,3140,13.6,1978,2,volvo 264gl,Gasoline
+21.6,4,121,115,2795,15.7,1978,2,saab 99gle,Diesel
+16.2,6,163,133,3410,15.8,1978,2,peugeot 604sl,Diesel
+31.5,4,89,71,1990,14.9,1978,2,volkswagen scirocco,Diesel
+29.5,4,98,68,2135,16.6,1978,3,honda accord lx,Diesel
+21.5,6,231,115,3245,15.4,1979,1,pontiac lemans v6,Diesel
+19.8,6,200,85,2990,18.2,1979,1,mercury zephyr 6,Gasoline
+22.3,4,140,88,2890,17.3,1979,1,ford fairmont 4,Gasoline
+20.2,6,232,90,3265,18.2,1979,1,amc concord dl 6,Gasoline
+20.6,6,225,110,3360,16.6,1979,1,dodge aspen 6,Diesel
+17,8,305,130,3840,15.4,1979,1,chevrolet caprice classic,Gasoline
+17.6,8,302,129,3725,13.4,1979,1,ford ltd landau,Gasoline
+16.5,8,351,138,3955,13.2,1979,1,mercury grand marquis,Diesel
+18.2,8,318,135,3830,15.2,1979,1,dodge st. regis,Gasoline
+16.9,8,350,155,4360,14.9,1979,1,buick estate wagon (sw),Diesel
+15.5,8,351,142,4054,14.3,1979,1,ford country squire (sw),Gasoline
+19.2,8,267,125,3605,15,1979,1,chevrolet malibu classic (sw),Gasoline
+18.5,8,360,150,3940,13,1979,1,chrysler lebaron town @ country (sw),Diesel
+31.9,4,89,71,1925,14,1979,2,vw rabbit custom,Gasoline
+34.1,4,86,65,1975,15.2,1979,3,maxda glc deluxe,Gasoline
+35.7,4,98,80,1915,14.4,1979,1,dodge colt hatchback custom,Gasoline
+27.4,4,121,80,2670,15,1979,1,amc spirit dl,Diesel
+25.4,5,183,77,3530,20.1,1979,2,mercedes benz 300d,Gasoline
+23,8,350,125,3900,17.4,1979,1,cadillac eldorado,Diesel
+27.2,4,141,71,3190,24.8,1979,2,peugeot 504,Gasoline
+23.9,8,260,90,3420,22.2,1979,1,oldsmobile cutlass salon brougham,Gasoline
+34.2,4,105,70,2200,13.2,1979,1,plymouth horizon,Gasoline
+34.5,4,105,70,2150,14.9,1979,1,plymouth horizon tc3,Diesel
+31.8,4,85,65,2020,19.2,1979,3,datsun 210,Diesel
+37.3,4,91,69,2130,14.7,1979,2,fiat strada custom,Diesel
+28.4,4,151,90,2670,16,1979,1,buick skylark limited,LPG
+28.8,6,173,115,2595,11.3,1979,1,chevrolet citation,Gasoline
+26.8,6,173,115,2700,12.9,1979,1,oldsmobile omega brougham,Gasoline
+33.5,4,151,90,2556,13.2,1979,1,pontiac phoenix,Diesel
+41.5,4,98,76,2144,14.7,1980,2,vw rabbit,Gasoline
+38.1,4,89,60,1968,18.8,1980,3,toyota corolla tercel,Gasoline
+32.1,4,98,70,2120,15.5,1980,1,chevrolet chevette,Gasoline
+37.2,4,86,65,2019,16.4,1980,3,datsun 310,Gasoline
+28,4,151,90,2678,16.5,1980,1,chevrolet citation,LPG
+26.4,4,140,88,2870,18.1,1980,1,ford fairmont,Diesel
+24.3,4,151,90,3003,20.1,1980,1,amc concord,Diesel
+19.1,6,225,90,3381,18.7,1980,1,dodge aspen,Gasoline
+34.3,4,97,78,2188,15.8,1980,2,audi 4000,Gasoline
+29.8,4,134,90,2711,15.5,1980,3,toyota corona liftback,Gasoline
+31.3,4,120,75,2542,17.5,1980,3,mazda 626,Gasoline
+37,4,119,92,2434,15,1980,3,datsun 510 hatchback,Diesel
+32.2,4,108,75,2265,15.2,1980,3,toyota corolla,Diesel
+46.6,4,86,65,2110,17.9,1980,3,mazda glc,Diesel
+27.9,4,156,105,2800,14.4,1980,1,dodge colt,Gasoline
+40.8,4,85,65,2110,19.2,1980,3,datsun 210,LPG
+44.3,4,90,48,2085,21.7,1980,2,vw rabbit c (diesel),Diesel
+43.4,4,90,48,2335,23.7,1980,2,vw dasher (diesel),Diesel
+36.4,5,121,67,2950,19.9,1980,2,audi 5000s (diesel),Diesel
+30,4,146,67,3250,21.8,1980,2,mercedes-benz 240d,Gasoline
+44.6,4,91,67,1850,13.8,1980,3,honda civic 1500 gl,Gasoline
+40.9,4,85,?,1835,17.3,1980,2,renault lecar deluxe,Gasoline
+33.8,4,97,67,2145,18,1980,3,subaru dl,Diesel
+29.8,4,89,62,1845,15.3,1980,2,vokswagen rabbit,Gasoline
+32.7,6,168,132,2910,11.4,1980,3,datsun 280-zx,Gasoline
+23.7,3,70,100,2420,12.5,1980,3,mazda rx-7 gs,Gasoline
+35,4,122,88,2500,15.1,1980,2,triumph tr7 coupe,Gasoline
+23.6,4,140,?,2905,14.3,1980,1,ford mustang cobra,Diesel
+32.4,4,107,72,2290,17,1980,3,honda accord,Diesel
+27.2,4,135,84,2490,15.7,1981,1,plymouth reliant,Gasoline
+26.6,4,151,84,2635,16.4,1981,1,buick skylark,Gasoline
+25.8,4,156,92,2620,14.4,1981,1,dodge aries wagon (sw),Gasoline
+23.5,6,173,110,2725,12.6,1981,1,chevrolet citation,Gasoline
+30,4,135,84,2385,12.9,1981,1,plymouth reliant,Gasoline
+39.1,4,79,58,1755,16.9,1981,3,toyota starlet,Gasoline
+39,4,86,64,1875,16.4,1981,1,plymouth champ,Gasoline
+35.1,4,81,60,1760,16.1,1981,3,honda civic 1300,Diesel
+32.3,4,97,67,2065,17.8,1981,3,subaru,Diesel
+37,4,85,65,1975,19.4,1981,3,datsun 210 mpg,Gasoline
+37.7,4,89,62,2050,17.3,1981,3,toyota tercel,Gasoline
+34.1,4,91,68,1985,16,1981,3,mazda glc 4,Diesel
+34.7,4,105,63,2215,14.9,1981,1,plymouth horizon 4,Gasoline
+34.4,4,98,65,2045,16.2,1981,1,ford escort 4w,Diesel
+29.9,4,98,65,2380,20.7,1981,1,ford escort 2h,Diesel
+33,4,105,74,2190,14.2,1981,2,volkswagen jetta,Gasoline
+34.5,4,100,?,2320,15.8,1981,2,renault 18i,Gasoline
+33.7,4,107,75,2210,14.4,1981,3,honda prelude,Diesel
+32.4,4,108,75,2350,16.8,1981,3,toyota corolla,Gasoline
+32.9,4,119,100,2615,14.8,1981,3,datsun 200sx,Diesel
+31.6,4,120,74,2635,18.3,1981,3,mazda 626,LPG
+28.1,4,141,80,3230,20.4,1981,2,peugeot 505s turbo diesel,Diesel
+30.7,6,145,76,3160,19.6,1981,2,volvo diesel,Gasoline
+25.4,6,168,116,2900,12.6,1981,3,toyota cressida,Diesel
+24.2,6,146,120,2930,13.8,1981,3,datsun 810 maxima,Gasoline
+22.4,6,231,110,3415,15.8,1981,1,buick century,Diesel
+26.6,8,350,105,3725,19,1981,1,oldsmobile cutlass ls,LPG
+20.2,6,200,88,3060,17.1,1981,1,ford granada gl,Gasoline
+17.6,6,225,85,3465,16.6,1981,1,chrysler lebaron salon,LPG
+28,4,112,88,2605,19.6,1982,1,chevrolet cavalier,Diesel
+27,4,112,88,2640,18.6,1982,1,chevrolet cavalier wagon,Gasoline
+34,4,112,88,2395,18,1982,1,chevrolet cavalier 2-door,Gasoline
+31,4,112,85,2575,16.2,1982,1,pontiac j2000 se hatchback,Gasoline
+29,4,135,84,2525,16,1982,1,dodge aries se,Gasoline
+27,4,151,90,2735,18,1982,1,pontiac phoenix,Gasoline
+24,4,140,92,2865,16.4,1982,1,ford fairmont futura,Diesel
+23,4,151,?,3035,20.5,1982,1,amc concord dl,Gasoline
+36,4,105,74,1980,15.3,1982,2,volkswagen rabbit l,Gasoline
+37,4,91,68,2025,18.2,1982,3,mazda glc custom l,Diesel
+31,4,91,68,1970,17.6,1982,3,mazda glc custom,Gasoline
+38,4,105,63,2125,14.7,1982,1,plymouth horizon miser,Diesel
+36,4,98,70,2125,17.3,1982,1,mercury lynx l,Gasoline
+36,4,120,88,2160,14.5,1982,3,nissan stanza xe,Gasoline
+36,4,107,75,2205,14.5,1982,3,honda accord,Diesel
+34,4,108,70,2245,16.9,1982,3,toyota corolla,Diesel
+38,4,91,67,1965,15,1982,3,honda civic,Diesel
+32,4,91,67,1965,15.7,1982,3,honda civic (auto),Diesel
+38,4,91,67,1995,16.2,1982,3,datsun 310 gx,Diesel
+25,6,181,110,2945,16.4,1982,1,buick century limited,Gasoline
+38,6,262,85,3015,17,1982,1,oldsmobile cutlass ciera (diesel),Gasoline
+26,4,156,92,2585,14.5,1982,1,chrysler lebaron medallion,Diesel
+22,6,232,112,2835,14.7,1982,1,ford granada l,Diesel
+32,4,144,96,2665,13.9,1982,3,toyota celica gt,LPG
+36,4,135,84,2370,13,1982,1,dodge charger 2.2,Gasoline
+27,4,151,90,2950,17.3,1982,1,chevrolet camaro,Gasoline
+27,4,140,86,2790,15.6,1982,1,ford mustang gl,Diesel
+44,4,97,52,2130,24.6,1982,2,vw pickup,Gasoline
+32,4,135,84,2295,11.6,1982,1,dodge rampage,Diesel
+28,4,120,79,2625,18.6,1982,1,ford ranger,Diesel
+31,4,119,82,2720,19.4,1982,1,chevy s-10,Gasoline
+28.99342831,8,307,165.5979045,3268.046641,12,1982,1,chevrolet chevelle malibu,Diesel
+24.9234714,8,350,206.3078073,2821.708247,11.5,1983,1,buick skylark 320,Diesel
+29.69537708,8,318,189.3392215,2690.111976,11,1984,1,plymouth satellite,Gasoline
+29.64605971,8,304,186.0918008,3011.83513,12,1985,1,amc rebel sst,Diesel
+27.33169325,8,302,171.2983429,3271.626906,10.5,1986,1,ford torino,Gasoline
+25.53172609,8,429,213.8903907,3545.225525,10,1987,1,ford galaxie 500,Diesel
+28.35842563,8,454,257.2961822,3846.907969,9,1988,1,chevrolet impala,Gasoline
+26.93486946,8,440,250.5768769,3529.436738,8.5,1989,1,plymouth fury iii,Diesel
+24.66105123,8,455,261.7157884,4203.885532,10,1990,1,pontiac catalina,Gasoline
+27.88512009,8,390,211.7325142,3424.875005,8.5,1991,1,amc ambassador dpl,Gasoline
+26.07316461,8,383,194.1894346,3011.95126,10,1992,1,dodge challenger se,Diesel
+25.26854049,8,340,206.0315285,3044.603881,8,1993,1,plymouth 'cuda 340,Gasoline
+27.88392454,8,400,185.6044485,3291.013094,9.5,1994,1,chevrolet monte carlo,Gasoline
+22.77343951,8,455,268.315007,2396.430014,10,1995,1,buick estate wagon (sw),LPG
+33.35016433,4,113,132.2831838,2015.524086,15,1996,3,toyota corona mark ii,LPG
+33.87542494,6,198,132.7975614,2286.475897,15.5,1997,1,plymouth duster,Diesel
+29.17433776,6,199,144.3828381,2169.940874,15.5,1998,1,amc hornet,Diesel
+35.02849467,6,200,118.3395527,1899.112233,16,1999,1,ford maverick,Gasoline
+38.78395185,4,97,127.9612078,1500,14.5,2000,3,datsun pl510,Gasoline
+36.9753926,4,97,80.87724711,1500,20.5,2001,2,volkswagen 1131 deluxe sedan,Gasoline
+41.93129754,4,110,122.6550377,2378.822834,17.5,2002,2,peugeot 504,Diesel
+37.7484474,4,107,127.4082788,1569.464636,14.5,2003,2,audi 100 ls,Diesel
+39.53505641,4,104,138.2213377,1698.537198,17.5,2004,2,saab 99e,Diesel
+37.75050363,4,121,149.7125138,1768.697307,12.5,2005,2,bmw 2002,Diesel
+34.71123455,6,199,144.5575613,1717.769605,15,2006,1,amc gremlin,Gasoline
+25.22184518,8,360,248.553927,3966.865073,14,2007,1,ford f250,Gasoline
+22.89801285,8,307,241.1312836,3510.140563,15,2008,1,chevy c20,Gasoline
+27.15139604,8,318,249.1026894,3733.496304,13.5,2009,1,dodge d200,Diesel
+23.39872262,8,304,251.4697788,3679.850415,18.5,2010,1,hi 1200d,Gasoline
+42.2166125,4,97,134.4655478,1500,14.5,2011,3,datsun pl510,Diesel
+42.79658678,4,140,145.3184454,1663.79283,15.5,2012,1,chevrolet vega 2300,Gasoline
+44.90455637,4,113,125.6443963,1500,14,2013,3,toyota corona,Gasoline
+35.37300555,6,232,148.6705027,1844.92481,13,2014,1,amc gremlin,Gasoline
+30.48457814,6,225,160.396308,2500.273688,15.5,2015,1,plymouth satellite custom,Diesel
+35.44508982,6,250,147.8228399,2851.984692,15.5,2016,1,chevrolet chevelle malibu,Diesel
+33.5583127,6,250,146.1548038,2489.789708,15.5,2017,1,ford torino 500,Gasoline
+35.61772719,6,232,142.8271155,2396.315103,15.5,2018,1,amc matador,Gasoline
+27.48065975,8,350,227.5934744,3875.747897,12,2019,1,chevrolet impala,Diesel
+28.9436279,8,400,246.9889812,4010.651703,11.5,2020,1,pontiac catalina brougham,Gasoline
+32.19372247,8,351,198.8716144,3866.846436,13.5,2021,1,ford galaxie 500,Diesel
+33.47693316,8,318,195.5449748,3449.881367,13,2022,1,plymouth fury iii,Diesel
+30.54273656,8,383,245.0338448,4106.491549,11.5,2023,1,dodge monaco (sw),Gasoline
+31.16870344,8,400,236.7957215,3735.52859,12,2024,1,ford country squire (sw),Gasoline
+30.99779261,8,400,221.2713997,4410.181044,12,2025,1,pontiac safari (sw),LPG
+25.04295602,6,258,135.7981318,2136.276891,13.5,1982,1,amc hornet sportabout (sw),Gasoline
+30.76031158,4,140,99.68215391,2179.020292,19,1983,1,chevrolet vega (sw),Gasoline
+28.47872246,6,250,117.5554949,3112.676488,15,1984,1,pontiac firebird,Diesel
+30.71424445,6,250,110.3134805,2635.10954,14.5,1985,1,ford mustang,LPG
+34.48723658,4,122,107.9585923,1623.18691,14,1986,1,mercury capri 2000,LPG
+35.47391969,4,116,114.8220243,1604.53895,14,1987,2,opel 1900,Diesel
+41.84816794,4,79,102.6531511,1957.48842,19.5,1988,2,peugeot 304,Gasoline
+40.62983544,4,88,111.8421473,1547.824008,14.5,1989,2,fiat 124b,Gasoline
+41.246156,4,71,114.5050049,1500,19,1990,3,toyota corolla 1200,Diesel
+48.02335258,4,72,93.51645959,1500,18,1991,3,datsun 1200,Diesel
+41.06199904,4,97,104.843224,1500,19,1992,2,volkswagen model 111,Gasoline
+40.06256024,4,91,103.3601116,1587.975957,20.5,1993,1,plymouth cricket,Diesel
+34.72156495,4,113,130.5053629,1820.773383,15.5,1994,3,toyota corona hardtop,Gasoline
+36.98157525,4,97.5,123.2481949,1772.842704,17,1995,1,dodge colt hardtop,Gasoline
+36.46252686,4,97,79.77277978,1696.535819,23.5,1996,2,volkswagen type 3,Gasoline
+34.95109025,4,140,131.3240975,1641.971536,19.5,1997,1,chevrolet vega,Gasoline
+33.24165152,4,122,125.6645221,1843.145209,16.5,1998,1,ford pinto runabout,Gasoline
+26.02868205,8,350,208.4245126,3588.190697,12,1999,1,chevrolet impala,Gasoline
+25.38733005,8,400,216.8916864,3901.051524,12,2000,1,pontiac catalina,Gasoline
+26.40758675,8,318,214.0530014,3698.574566,13.5,2001,1,plymouth fury iii,Diesel
+29.62505164,8,351,186.6226002,3550.406072,13,2002,1,ford galaxie 500,Diesel
+33.91248006,8,304,185.1900304,3274.048464,11.5,2003,1,amc ambassador sst,Diesel
+25.25597976,8,429,242.7685947,4133.729861,11,2004,1,mercury marquis,LPG
+29.6070658,8,350,190.9452288,4126.575579,13.5,2005,1,buick lesabre custom,Gasoline
+27.52327205,8,350,195.6261287,3443.054973,13.5,2006,1,oldsmobile delta 88 royale,Gasoline
+26.70976049,8,400,244.3901653,3789.94729,12.5,2007,1,chrysler newport royal,Diesel
+34.92279121,3,70,154.2050425,1839.945102,13.5,2008,3,mazda rx2 coupe,Gasoline
+33.47607313,8,304,187.7925371,3214.204018,12.5,2009,1,amc matador (sw),LPG
+28.52834792,8,307,165.6764443,3480.46561,14,2010,1,chevrolet chevelle concours (sw),Gasoline
+31.92928731,8,302,189.2141556,3693.19392,16,2011,1,ford gran torino (sw),LPG
+24.76050979,8,318,189.4777696,3304.16666,14,2012,1,plymouth satellite custom (sw),Gasoline
+35.84380501,4,121,163.8293182,2126.498458,14.5,2013,2,volvo 145e (sw),Diesel
+38.57409414,4,121,124.0292302,1957.10023,18,2014,2,volkswagen 411 (sw),Gasoline
+37.0019853,4,120,118.3425589,2429.163648,19.5,2015,2,peugeot 504 (sw),LPG
+42.98352155,4,96,131.475052,1574.010339,18,2016,2,renault 12 (sw),Gasoline
+35.02486217,4,122,151.4587767,2180.384233,16,2017,1,ford pinto (sw),Diesel
+44.76065622,4,97,133.8721131,1911.038212,17,2018,3,datsun 510 (sw),LPG
+41.11422514,4,120,141.6229844,1547.625147,14.5,2019,3,toyouta corona mark ii (sw),Gasoline
+48.55578809,4,98,131.8586539,1500,15,2020,1,dodge colt (sw),Diesel
+43.76345956,4,97,140.8445679,1500,16.5,2021,3,toyota corolla 1600 (sw),Diesel
+29.38301279,8,350,231.5854427,3284.688607,13,2022,1,buick century 350,Gasoline
+31.19648591,8,304,220.6020454,2904.749969,11.5,2023,1,amc matador,Diesel
+33.23080424,8,350,194.2305277,2662.223838,13,2024,1,chevrolet malibu,Diesel
+33.25750222,8,302,180.5170276,3103.085018,14.5,2025,1,ford gran torino,Diesel
+23.94047959,8,318,166.2068077,3302.583518,12.5,1982,1,dodge coronet custom,Gasoline
+23.22653487,8,429,221.1906996,4638.108088,11.5,1983,1,mercury marquis brougham,Gasoline
+23.5941551,8,400,180.6687303,4275.289264,12,1984,1,chevrolet caprice classic,LPG
+25.53728998,8,351,207.4455786,3807.307273,13,1985,1,ford ltd,Diesel
+23.39589381,8,318,176.823887,3868.270149,14.5,1986,1,plymouth fury gran sedan,Gasoline
+23.34467571,8,440,249.7378795,4494.450742,11,1987,1,chrysler new yorker brougham,Diesel
+22.41578369,8,455,257.835771,4550.314577,11,1988,1,buick electra 225 custom,Gasoline
+21.4729701,8,360,220.3839327,3502.309601,11,1989,1,amc ambassador brougham,Gasoline
+30.19224055,6,225,164.2693243,2243.571673,16.5,1990,1,plymouth valiant,Gasoline
+28.32211054,6,250,129.1913123,2556.672049,18,1991,1,chevrolet nova custom,Gasoline
+30.01022691,6,232,130.1056056,2396.594528,16,1992,1,amc hornet,Diesel
+29.73082573,6,250,133.9416088,2170.011172,16.5,1993,1,ford maverick,Gasoline
+32.56925852,6,198,137.8189149,2328.526338,16,1994,1,plymouth duster,LPG
+37.75870935,4,97,100.9670733,1557.25684,21,1995,2,volkswagen super beetle,LPG
+23.11457097,8,400,192.8392819,4122.375185,14,1996,1,chevrolet impala,Diesel
+23.39544546,8,400,200.9070791,4223.217991,12.5,1997,1,ford country,Gasoline
+25.87742858,8,360,213.9065483,4281.449231,13,1998,1,plymouth custom suburb,Gasoline
+26.20810171,8,350,229.5870358,3952.067736,12.5,1999,1,oldsmobile vista cruiser,Diesel
+35.3723718,6,232,147.2048218,2374.123651,15,2000,1,amc gremlin,Diesel
+34.14915563,4,97,132.5727403,1960.559946,19,2001,3,toyota carina,Gasoline
+35.51510078,4,140,122.6667469,1615.76449,19.5,2002,1,chevrolet vega,Diesel
+36.05110817,4,108,146.1929559,1500,16.5,2003,3,datsun 610,Diesel
+28.56245757,3,70,144.8215899,1793.713515,13.5,2004,3,maxda rx3,LPG
+33.54697225,4,122,132.9870989,1582.406153,18.5,2005,1,ford pinto,Diesel
+35.92046042,6,155,147.3288192,1982.128514,14,2006,1,mercury capri v6,Diesel
+45.92648422,4,98,133.9671369,1737.425077,15.5,2007,2,fiat 124 sport coupe,Gasoline
+29.81527807,8,350,200.0650897,3570.478785,13,2008,1,chevrolet monte carlo s,Diesel
+32.00309468,8,400,265.3306433,3815.798154,9.5,2009,1,pontiac grand prix,Diesel
+44.53057646,4,68,96.68673309,1500,19.5,2010,2,fiat 128,Gasoline
+37.46264392,4,116,115.5666119,1679.190023,15.5,2011,2,opel manta,Gasoline
+38.28564563,4,114,136.2874482,1877.908635,14,2012,2,audi 100ls,Gasoline
+36.70386607,4,121,170.2845186,2223.047622,15.5,2013,2,volvo 144ea,Diesel
+32.98206389,8,318,197.9109907,2786.789609,11,2014,1,dodge dart custom,LPG
+38.78122509,4,121,156.9643655,2176.512732,14,2015,2,saab 99le,Gasoline
+39.60558862,6,156,155.4014386,2252.354266,13.5,2016,3,toyota mark ii,Diesel
+25.19629787,8,350,234.9625357,2837.921755,11,2017,1,oldsmobile omega,Gasoline
+38.37371419,6,198,149.4548418,2321.816562,16.5,2018,1,plymouth duster,LPG
+40.78091125,6,232,170.1325472,2411.511049,16,2019,1,amc hornet,Diesel
+30.61892735,6,250,145.9222177,2626.133539,17,2020,1,chevrolet nova,Diesel
+47.66740454,4,79,118.6915033,1500,19,2021,3,datsun b210,Gasoline
+44.19930273,4,122,132.4938368,2084.881056,16.5,2022,1,ford pinto,Gasoline
+49.19304869,4,71,131.2745328,1500,21,2023,3,toyota corolla 1200,Gasoline
+40.29867314,4,140,125.0470447,1964.524752,17,2024,1,chevrolet vega,Gasoline
+34.73712595,6,250,154.2902153,2951.880266,17,2025,1,chevrolet chevelle malibu classic,Diesel
+23.87539257,6,258,146.0789651,3284.651831,18,1982,1,amc matador,Diesel
+29.14718486,6,225,137.3660912,3468.97642,16.5,1983,1,plymouth satellite sebring,LPG
+24.56115153,8,302,166.5356639,3956.508488,14,1984,1,ford gran torino,LPG
+26.69986881,8,350,183.4408999,4174.383011,14.5,1985,1,buick century luxus (sw),Diesel
+23.23349342,8,318,192.7363175,3885.0555,13.5,1986,1,dodge coronet custom (sw),Diesel
+24.35587697,8,302,162.234847,4293.863325,16,1987,1,ford gran torino (sw),LPG
+26.82703443,8,304,184.3296967,3599.281508,15.5,1988,1,amc matador (sw),Diesel
+37.93827137,4,98,109.4987919,2016.304012,16.5,1989,2,audi fox,Gasoline
+38.05491987,4,79,112.9504663,1500,15.5,1990,2,volkswagen dasher,Gasoline
+40.41428551,4,97,97.26813095,1997.20324,14.5,1991,2,opel manta,Gasoline
+39.78503353,4,76,81.41078153,1500,16.5,1992,3,toyota corona,LPG
+44.56926772,4,83,100.2721188,1500,19,1993,3,datsun 710,Diesel
+40.91976559,4,90,126.6552403,1737.082673,14.5,1994,1,dodge colt,Gasoline
+38.16364574,4,90,110.8424974,1619.911109,15.5,1995,2,fiat 128,Diesel
+36.32609858,4,116,106.4480047,1500,14,1996,2,fiat 124 tc,Diesel
+34.35908677,4,120,153.3115707,2029.378374,15,1997,3,honda civic,Gasoline
+40.24388313,4,108,116.519861,1643.861578,15.5,1998,3,subaru,Gasoline
+44.99396935,4,79,83.51194043,1640.941371,16,1999,2,fiat x1.9,Diesel
+33.1009857,6,225,138.4001445,2568.039164,16,2000,1,plymouth valiant custom,Gasoline
+32.49289642,6,250,139.4794578,2575.686276,16,2001,1,chevrolet nova,Diesel
+27.63995056,6,250,101.7876718,3326.3289,21,2002,1,mercury monarch,Gasoline
+29.66450739,6,250,119.5835645,2712.379051,19.5,2003,1,ford maverick,Diesel
+30.98614495,8,400,213.4380071,3942.585575,11.5,2004,1,pontiac catalina,Diesel
+28.17129716,8,350,180.8592137,3865.609077,14,2005,1,chevrolet bel air,Diesel
+34.53154902,8,318,179.196956,3803.770825,14.5,2006,1,plymouth grand fury,Diesel
+29.94766584,8,351,199.2245733,4152.797037,13.5,2007,1,ford ltd,Gasoline
+29.81739301,6,231,159.5020118,3259.682043,21,2008,1,buick century,Gasoline
+32.71310722,6,250,147.5082414,3293.135447,18.5,2009,1,chevroelt chevelle malibu,Gasoline
+28.65063666,6,258,172.46637,2856.443588,19,2010,1,amc matador,Diesel
+35.37416921,6,225,128.7991523,3089.115831,19,2011,1,plymouth fury,Diesel
+39.31719116,6,231,139.7447483,2321.479468,15,2012,1,buick skyhawk,Diesel
+34.55863536,8,262,148.5809193,2648.375393,13.5,2013,1,chevrolet monza 2+2,Gasoline
+31.32675226,8,302,174.5441398,2606.521245,12,2014,1,ford mustang ii,Gasoline
+46.42556185,4,97,123.9333945,1592.511638,16,2015,3,toyota corolla,Gasoline
+41.44412032,4,140,127.5876394,1890.109572,17,2016,1,ford pinto,Gasoline
+40.79358597,6,232,151.020554,2323.196896,16,2017,1,amc gremlin,Diesel
+39.70922377,4,140,113.4846058,1854.045029,18.5,2018,1,pontiac astro,Gasoline
+39.89252767,4,134,158.937646,1601.91984,13.5,2019,3,toyota corona,Gasoline
+40.82097114,4,90,119.1784882,1500,16.5,2020,2,volkswagen dasher,Diesel
+40.16837943,4,119,157.6729583,1915.204706,17,2021,3,datsun 710,Gasoline
+35.84579658,6,171,150.4272535,2043.757216,14.5,2022,1,ford pinto,Gasoline
+47.88230395,4,90,125.0675322,1500,14,2023,2,volkswagen rabbit,Diesel
+37.9533816,6,232,146.6976728,2908.624907,17,2024,1,amc pacer,Gasoline
+43.2543665,4,115,150.9770856,2180.617262,15,2025,2,audi 100ls,Diesel
+33.02600378,4,120,124.4272276,2831.158384,17,1982,2,peugeot 504,Diesel
+35.10706815,4,121,141.7915253,2510.302697,14.5,1983,2,volvo 244dl,LPG
+34.87068633,4,121,147.9652117,2157.316324,13.5,1984,2,saab 99le,Gasoline
+49.04033833,4,91,91.59003758,1500,17.5,1985,3,honda civic cvcc,Diesel
+40.0513347,4,107,117.1026431,1878.614525,15.5,1986,2,fiat 131,Gasoline
+34.28568489,4,116,127.9011722,1738.820106,16.9,1987,2,opel 1900,Gasoline
+34.058215,4,140,118.236077,1876.118884,14.9,1988,1,capri ii,Gasoline
+38.36494483,4,98,130.5094043,2162.227062,17.7,1989,1,dodge colt,LPG
+38.15307443,4,101,116.5984205,1614.877088,15.3,1990,2,renault 12tl,Gasoline
+30.72800099,8,305,160.192249,3515.826961,13,1991,1,chevrolet chevelle malibu classic,Gasoline
+28.94647525,8,318,186.2810441,3935.717249,13,1992,1,dodge coronet brougham,Diesel
+27.55434217,8,304,148.6894834,3178.249191,13.9,1993,1,amc matador,Gasoline
+25.20641256,8,351,196.4064355,3587.300719,12.8,1994,1,ford gran torino,Gasoline
+31.57030555,6,225,129.9737602,2751.057583,15.4,1995,1,plymouth valiant,Gasoline
+33.9069701,6,250,137.5381657,2656.443627,14.5,1996,1,chevrolet nova,Gasoline
+38.71279759,6,200,99.60459269,1982.861428,17.6,1997,1,ford maverick,Gasoline
+36.12818749,6,232,123.4769368,2468.626749,17.6,1998,1,amc hornet,Gasoline
+39.90852244,4,85,66.26120673,1500,22.2,1999,1,chevrolet chevette,Diesel
+38.44636185,4,98,83.16097177,1665.87218,22.1,2000,1,chevrolet woody,Gasoline
+43.57063476,4,90,117.1041466,1511.968874,14.2,2001,2,vw rabbit,Gasoline
+45.23228513,4,91,100.8580016,1500,17.4,2002,3,honda civic,Diesel
+34.50745021,6,225,144.7545756,3217.216765,17.7,2003,1,dodge aspen se,Gasoline
+32.51641744,6,250,109.3302386,2949.686753,21,2004,1,ford granada ghia,Diesel
+30.8140594,6,250,151.0228864,3125.531489,16.2,2005,1,pontiac ventura sj,Gasoline
+33.01557472,6,258,136.9639746,2477.204035,17.8,2006,1,amc pacer d/l,Gasoline
+45.62156905,4,97,101.9163531,1500,12.2,2007,2,volkswagen rabbit,Gasoline
+49.36610249,4,85,128.033983,1500,17,2008,3,datsun b-210,Gasoline
+45.5076041,4,97,127.2736229,1622.00328,16.4,2009,3,toyota corolla,Gasoline
+39.34466126,4,140,113.7903583,1978.974987,13.6,2010,1,ford pinto,Gasoline
+33.92434992,4,130,146.7688584,2700.752743,15.7,2011,2,volvo 245,Gasoline
+30.03007053,8,318,197.0838281,3378.858652,13.2,2012,1,plymouth volare premier v8,Gasoline
+36.2275719,4,120,113.0826513,2539.539901,21.9,2013,2,peugeot 504,Gasoline
+36.43009537,6,156,151.5282262,2118.602277,15.5,2014,3,toyota mark ii,Gasoline
+40.80546298,6,168,159.6801575,3339.433065,16.7,2015,2,mercedes-benz 280s,Gasoline
+34.44178102,8,350,216.9837999,3536.078816,12.1,2016,1,cadillac seville,Gasoline
+32.27113128,8,350,189.6889971,3108.872428,12,2017,1,chevy c10,Diesel
+32.10800353,8,302,195.9768653,3107.313019,15,2018,1,ford f108,Gasoline
+31.7027825,8,318,204.9084286,2694.640837,14,2019,1,dodge d100,Diesel
+48.46946151,4,98,111.2882101,1509.75784,18.5,2020,3,honda accord cvcc,Diesel
+49.31793844,4,111,135.2258278,1708.930941,14.8,2021,1,buick opel isuzu deluxe,Gasoline
+43.22636279,4,122,155.7463368,1500,15.5,2023,1,plymouth arrow gs,Diesel
+36.26374828,8,305,190.0306322,3176.116934,12.5,2025,1,chevrolet caprice classic,Diesel
+31.62931713,8,260,146.9822331,3504.006275,19,1982,1,oldsmobile cutlass supreme,Gasoline
+21.96546961,8,318,179.4348539,3860.097809,13.7,1983,1,dodge monaco brougham,Gasoline
+26.77252038,8,302,169.9519322,3295.849604,14.9,1984,1,mercury cougar brougham,Diesel
+24.87456826,6,250,147.851718,2979.155764,16.4,1985,1,chevrolet concours,Diesel
+30.35613627,6,231,147.4955272,2883.121041,16.9,1986,1,buick skylark,Gasoline
+32.17790119,6,225,127.1476479,2959.846675,17.7,1987,1,plymouth volare custom,Gasoline
+29.82856004,6,250,144.1739407,2898.798154,19,1988,1,ford granada,Gasoline
+25.24451044,8,400,215.475996,3640.223195,11.1,1989,1,pontiac grand prix lj,Gasoline
+25.66939258,8,350,224.7526087,3783.094891,11.4,1990,1,chevrolet monte carlo landau,Diesel
+28.6591955,8,400,217.6081218,3685.706329,12.2,1991,1,chrysler cordoba,Gasoline
+26.53926674,8,351,201.359638,3408.595101,14.5,1992,1,ford thunderbird,Gasoline
+41.63291718,4,97,115.4791078,1500,14.5,1993,2,volkswagen rabbit custom,Diesel
+36.99114368,4,151,117.48582,1861.362675,16,1994,1,pontiac sunbird coupe,Gasoline
+37.2967993,4,97,106.6611417,1802.243135,18.2,1995,3,toyota corolla liftback,Gasoline
+42.58788818,4,140,122.7965269,2382.920964,15.8,1996,1,ford mustang ii 2+2,Diesel
+44.76783804,4,98,104.7416595,1501.157384,17,1997,1,chevrolet chevette,Diesel
+42.64971483,4,98,126.2283549,1500,15.9,1998,1,dodge colt m/m,Gasoline
+43.77290863,4,97,99.76299996,1500,16.4,1999,3,subaru dl,Gasoline
+42.77642707,4,97,116.7564541,1938.492926,14.1,2000,2,volkswagen dasher,Gasoline
+37.50486667,6,146,157.9227036,1914.089936,14.5,2001,3,datsun 810,Gasoline
+33.91495852,4,121,167.2754317,2031.60158,12.8,2002,2,bmw 320i,Gasoline
+35.47052712,3,80,154.8632367,2200.376214,13.5,2003,3,mazda rx-4,Gasoline
+45.19940719,4,78,100.1351797,1500,19.4,2006,3,mazda glc deluxe,Gasoline
+33.99334153,8,260,136.8141593,2989.015754,15.5,2009,1,oldsmobile cutlass salon brougham,Gasoline
+38.53090848,8,318,187.9922312,3162.15694,13.2,2010,1,dodge diplomat,Gasoline
+36.80996342,8,302,189.9719594,2591.195695,12.8,2011,1,mercury monarch ghia,Gasoline
+32.67823209,6,231,145.1681354,2936.91827,19.2,2012,1,pontiac phoenix lj,Gasoline
+38.53572389,6,200,156.2398676,2800.628591,18.2,2013,1,chevrolet malibu,Gasoline
+40.84431239,6,200,118.7423434,2354.148613,15.8,2014,1,ford fairmont (auto),Gasoline
+43.76493052,4,140,119.8562512,2109.544714,15.4,2015,1,ford fairmont (man),Diesel
+34.26126007,6,225,149.2445182,3299.377329,17.2,2016,1,plymouth volare,Diesel
+35.43153185,6,232,147.970983,2545.858973,17.2,2017,1,amc concord,Diesel
+40.3338223,6,231,169.8392769,2746.186906,15.8,2018,1,buick century special,Diesel
+36.78466107,6,200,128.9111574,2245.758727,16.7,2019,1,mercury zephyr,Gasoline
+37.08763886,6,225,169.7868083,2560.208781,18.7,2020,1,dodge aspen,Gasoline
+37.44926811,6,258,169.1149153,2489.686994,15.1,2021,1,amc concord d/l,Gasoline
+35.34613906,8,305,193.273727,2778.777738,13.2,2022,1,chevrolet monte carlo landau,Diesel
+35.78094929,6,231,224.3365994,2961.305182,13.4,2023,1,buick regal sport coupe (turbo),Diesel
+30.01746532,8,302,196.5232288,1980.328039,11.2,2024,1,ford futura,Gasoline
+34.05122472,8,318,175.7360784,3353.156313,13.7,2025,1,dodge magnum xe,Gasoline
+39.4948637,4,98,112.7654035,1652.214142,16.5,1982,1,chevrolet chevette,Gasoline
+35.20443364,4,134,139.3009135,2059.825017,14.2,1983,3,toyota corona,Gasoline
+40.86482261,4,119,121.744373,1750.383048,14.7,1984,3,datsun 510,Diesel
+38.63971724,4,105,110.4580353,1743.872082,14.5,1985,1,dodge omni,Diesel
+31.01991103,4,134,131.9403019,2109.732401,14.8,1986,3,toyota celica gt liftback,Gasoline
+34.46148115,4,156,140.1067377,2329.371788,16.7,1987,1,plymouth sapporo,LPG
+37.88254658,4,151,112.4969485,2331.550654,17.6,1988,1,oldsmobile starfire sx,Diesel
+32.4282757,4,119,123.7837663,1978.684954,14.9,1989,3,datsun 200-sx,Gasoline
+34.2263275,5,131,136.7444593,2432.569157,15.9,1990,2,audi 5000,Gasoline
+28.82046612,6,163,171.2272902,2573.713954,13.6,1991,2,volvo 264gl,Gasoline
+31.6369827,4,121,155.4360015,2295.995443,15.7,1992,2,saab 99gle,Gasoline
+29.32420695,6,163,164.7938567,2554.201402,15.8,1993,2,peugeot 604sl,Gasoline
+44.29811939,4,89,114.7169871,1960.193962,14.9,1994,2,volkswagen scirocco,Gasoline
+40.89956625,4,98,76.01457379,1500,16.6,1995,3,honda accord lx,Gasoline
+34.43960417,6,231,163.487657,2425.782962,15.4,1996,1,pontiac lemans v6,Gasoline
+32.02937281,6,200,105.1028622,2829.678046,18.2,1997,1,mercury zephyr 6,Diesel
+35.72703469,4,140,122.3755906,2378.537519,17.3,1998,1,ford fairmont 4,Gasoline
+34.92426135,6,232,117.3033011,2754.288173,18.2,1999,1,amc concord dl 6,Gasoline
+37.37203363,6,225,136.0531852,3051.502339,16.6,2000,1,dodge aspen 6,Gasoline
+28.324369,8,305,181.1082679,3400.563338,15.4,2001,1,chevrolet caprice classic,LPG
+35.86606675,8,302,164.322988,3347.115169,13.4,2002,1,ford ltd landau,Gasoline
+26.7958244,8,351,181.9650388,2999.545911,13.2,2003,1,mercury grand marquis,Gasoline
+32.29642981,8,318,175.5307942,3032.864321,15.2,2004,1,dodge st. regis,LPG
+32.67663441,8,350,201.2704083,3490.688981,14.9,2005,1,buick estate wagon (sw),Diesel
+30.86198374,8,351,184.7682189,3289.665587,14.3,2006,1,ford country squire (sw),Diesel
+32.95460096,8,267,154.6700778,3205.810354,15,2007,1,chevrolet malibu classic (sw),Gasoline
+33.2837555,8,360,202.9626682,3414.904053,13,2008,1,chrysler lebaron town @ country (sw),Gasoline
+46.31399813,4,89,109.5624342,1500,14,2009,2,vw rabbit custom,Diesel
+48.52127049,4,86,93.43418101,1579.425562,15.2,2010,3,maxda glc deluxe,Diesel
+53.19920419,4,98,120.2188484,1500,14.4,2011,1,dodge colt hatchback custom,Diesel
+44.11403097,4,121,140.0075979,2068.06508,15,2012,1,amc spirit dl,Diesel
+40.21418081,5,183,131.0022174,2949.964162,20.1,2013,2,mercedes benz 300d,Gasoline
+41.19919975,8,350,167.5134787,3097.808006,17.4,2014,1,cadillac eldorado,Diesel
+44.41459904,4,141,114.007423,2436.147338,24.8,2015,2,peugeot 504,Gasoline
+42.32572424,8,260,133.7836495,2822.193233,22.2,2016,1,oldsmobile cutlass salon brougham,Gasoline
+48.07963792,4,85,117.8004165,1500,19.2,2019,3,datsun 210,Gasoline
+47.42074053,4,151,141.8878916,2036.909288,16,2021,1,buick skylark limited,Gasoline
+46.75819681,6,173,162.4095785,1829.773396,11.3,2022,1,chevrolet citation,Gasoline
+45.23465477,6,173,163.5365015,2245.222715,12.9,2023,1,oldsmobile omega brougham,Gasoline
+49.19419476,4,89,97.27629544,1572.544604,18.8,1982,3,toyota corolla tercel,Diesel
+41.8956147,4,98,101.0194589,1500,15.5,1983,1,chevrolet chevette,Gasoline
+47.16463759,4,86,103.3264008,1649.868738,16.4,1984,3,datsun 310,Diesel
+40.7975537,4,151,120.6928342,2444.692259,16.5,1985,1,chevrolet citation,Gasoline
+38.8508327,4,140,120.7863519,2661.325835,18.1,1986,1,ford fairmont,Gasoline
+36.92701927,4,151,102.5179932,2356.79801,20.1,1987,1,amc concord,Gasoline
+32.91095761,6,225,132.1632767,3107.08587,18.7,1988,1,dodge aspen,Gasoline
+45.74200768,4,97,114.9648848,1500,15.8,1989,2,audi 4000,Gasoline
+42.76390594,4,134,133.9801011,2587.385882,15.5,1990,3,toyota corona liftback,Gasoline
+42.47946649,4,120,80.53744622,1657.708726,17.5,1991,3,mazda 626,Gasoline
+49.6483327,4,119,147.883747,1841.796507,15,1992,3,datsun 510 hatchback,LPG
+44.13971389,4,108,109.1041037,1729.342622,15.2,1993,3,toyota corolla,Gasoline
+41.69031405,4,156,131.1009407,2155.172777,14.4,1995,1,dodge colt,Diesel
+47.37162277,5,121,124.6403135,2334.939648,19.9,1999,2,audi 5000s (diesel),Gasoline
+45.91622175,4,146,104.093176,2732.722442,21.8,2000,2,mercedes-benz 240d,Diesel
+49.04823963,4,97,115.7006773,1500,18,2002,3,subaru dl,Diesel
+45.25669102,4,89,107.4568189,1582.033679,15.3,2003,2,vokswagen rabbit,Diesel
+47.07550645,6,168,174.5041891,2569.637084,11.4,2004,3,datsun 280-zx,Gasoline
+36.50549126,3,70,145.14961,1656.347181,12.5,2005,3,mazda rx-7 gs,Gasoline
+49.95160912,4,122,154.0341559,1845.826912,15.1,2006,2,triumph tr7 coupe,Gasoline
+46.04567658,4,107,113.923812,1701.796667,17,2007,3,honda accord,Diesel
+44.35023947,4,135,129.0109905,1856.313213,15.7,2008,1,plymouth reliant,Diesel
+41.70588524,4,151,138.006544,1930.483659,16.4,2009,1,buick skylark,LPG
+39.74900561,4,156,147.0552593,2087.951936,14.4,2010,1,dodge aries wagon (sw),Gasoline
+38.65722832,6,173,166.3703031,2235.660945,12.6,2011,1,chevrolet citation,Diesel
+46.82586291,4,135,135.3873022,1695.830949,12.9,2012,1,plymouth reliant,Diesel
+49.58993314,4,97,117.0263547,1500,17.8,2016,3,subaru,Gasoline
+49.40383132,4,105,115.2135722,1500,14.9,2020,1,plymouth horizon 4,Gasoline
+49.38507245,4,98,118.7192075,1500,16.2,2021,1,ford escort 4w,Diesel
+46.46311156,4,98,131.1371127,2048.174846,20.7,2022,1,ford escort 2h,Diesel
+44.61531925,4,119,141.8947049,2011.468196,14.8,1982,3,datsun 200sx,Diesel
+41.48012294,4,120,92.22392185,2275.148763,18.3,1983,3,mazda 626,Gasoline
+38.46196758,4,141,116.9740007,2682.646647,20.4,1984,2,peugeot 505s turbo diesel,Diesel
+39.29494127,6,145,114.5117274,2796.076586,19.6,1985,2,volvo diesel,Gasoline
+36.16297373,6,168,145.024365,2502.303561,12.6,1986,3,toyota cressida,Gasoline
+34.62268272,6,146,166.2570681,2686.332219,13.8,1987,3,datsun 810 maxima,Gasoline
+34.24543712,6,231,141.4994441,3069.646649,15.8,1988,1,buick century,Diesel
+36.34553811,8,350,139.7557645,3460.336921,19,1989,1,oldsmobile cutlass ls,Diesel
+32.83869303,6,200,120.2692818,2715.174651,17.1,1990,1,ford granada gl,Gasoline
+32.46547783,6,225,119.6557905,2709.271641,16.6,1991,1,chrysler lebaron salon,Gasoline
+39.7824797,4,112,112.0372491,2244.879778,19.6,1992,1,chevrolet cavalier,Diesel
+40.00342344,4,112,109.0994912,1558.523587,18.6,1993,1,chevrolet cavalier wagon,Gasoline
+47.78028798,4,112,139.9450506,1736.33642,18,1994,1,chevrolet cavalier 2-door,Diesel
+42.79755906,4,112,113.0303865,1973.032775,16.2,1995,1,pontiac j2000 se hatchback,Gasoline
+42.24818496,4,135,111.0860765,2126.671556,16,1996,1,dodge aries se,Gasoline
+40.0251848,4,151,105.9660989,2019.938024,18,1997,1,pontiac phoenix,Gasoline
+37.3953522,4,140,123.6103825,2400.127565,16.4,1998,1,ford fairmont futura,Gasoline
+47.85398043,4,105,99.26910207,1500,15.3,1999,2,volkswagen rabbit l,Diesel
+45.79599658,4,91,117.5981709,1500,17.6,2001,3,mazda glc custom,Gasoline
+49.06530487,4,107,113.2516862,1500,14.5,2005,3,honda accord,Gasoline
+38.92055632,6,181,164.2257043,2178.518452,16.4,2010,1,buick century limited,Diesel
+37.75220855,4,156,150.8427282,1810.638008,14.5,2012,1,chrysler lebaron medallion,Gasoline
+37.14848996,6,232,163.1390912,2494.044944,14.7,2013,1,ford granada l,Diesel
+46.88173468,4,144,147.9475434,2150.427435,13.9,2014,3,toyota celica gt,Diesel
+44.48351195,4,151,144.5892859,2294.886686,17.3,2016,1,chevrolet camaro,Diesel
+47.75234168,4,140,136.3119142,1990.86558,15.6,2017,1,ford mustang gl,Gasoline
+48.24619269,4,135,131.8740687,1877.068872,11.6,2019,1,dodge rampage,Diesel
+43.80317066,4,120,120.4603541,1858.96043,18.6,2020,1,ford ranger,Diesel
+49.78383834,4,119,128.6932492,1902.882851,19.4,2021,1,chevy s-10,Gasoline

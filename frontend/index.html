@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🚗 Fuel Efficiency Predictor</title>
+  <style>
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 20px;
+      color: #2b2b2b;
+      text-align: center;
+      background-color: #f9f9f9;
+    }
+
+    h1 {
+      font-family: 'Georgia', serif;
+      color: #1a3c34;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      background: linear-gradient(to right, #1a3c34, #74ebd5);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+      border-bottom: 2px solid #74ebd5;
+      padding-bottom: 10px;
+    }
+
+    form {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      border: 2px solid #1a3c34;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .input-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      width: 100%;
+    }
+
+    .label-text {
+      font-variant: small-caps;
+      font-weight: 600;
+      color: #1a3c34;
+      width: 130px;
+      text-align: right;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    input[type="number"],
+    select {
+      width: 180px;
+      padding: 6px;
+      border: 1.5px solid #1a3c34;
+      border-radius: 5px;
+      font-size: 1em;
+      background-color: #f9f9f9;
+    }
+
+    input[type="number"]:focus,
+    select:focus {
+      border-color: #b8860b;
+      outline: none;
+      box-shadow: 0 0 5px rgba(184, 134, 11, 0.3);
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-size: 1.1em;
+      background: linear-gradient(45deg, #1a3c34, #4682b4);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 320px;
+      font-family: 'Georgia', serif;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    button:hover {
+      background: linear-gradient(45deg, #4682b4, #1a3c34);
+    }
+
+    h2 {
+      margin-top: 25px;
+      font-family: 'Georgia', serif;
+      color: #8b0000;
+      font-size: 1.4em;
+      font-variant: small-caps;
+    }
+
+    .icon {
+      margin-right: 5px;
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+  <h1>🚙 Fuel Efficiency (MPG) Prediction</h1>
+  <form id="prediction-form">
+    <div class="input-row">
+      <label class="label-text"><span class="icon">🔢</span>Cylinders:</label>
+      <input type="number" name="Cylinders" required />
+    </div>
+    <div class="input-row">
+      <label class="label-text"><span class="icon">📏</span>Displacement:</label>
+      <input type="number" name="Displacement" required />
+    </div>
+    <div class="input-row">
+      <label class="label-text"><span class="icon">🐎</span>Horsepower:</label>
+      <input type="number" name="Horsepower" required />
+    </div>
+    <div class="input-row">
+      <label class="label-text"><span class="icon">⚖</span>Weight:</label>
+      <input type="number" name="Weight" required />
+    </div>
+    <div class="input-row">
+      <label class="label-text"><span class="icon">🚀</span>Acceleration:</label>
+      <input type="number" name="Acceleration" required />
+    </div>
+    <div class="input-row">
+      <label class="label-text"><span class="icon">📅</span>Model Year:</label>
+      <input type="number" name="Model Year" required />
+    </div>
+    <div class="input-row">
+      <label class="label-text"><span class="icon">🌍</span>Origin:</label>
+      <select name="Origin">
+        <option value="USA">USA</option>
+        <option value="Europe">Europe</option>
+        <option value="Japan">Japan</option>
+      </select>
+    </div>
+    <div class="input-row">
+      <label class="label-text"><span class="icon">⛽</span>Fuel Type:</label>
+      <select name="Fuel Type">
+        <option value="Gasoline">Gasoline</option>
+        <option value="Diesel">Diesel</option>
+        <option value="LPG">LPG</option>
+      </select>
+    </div>
+    <button type="submit">🔍 Predict MPG</button>
+  </form>
+  <h2 id="result">⛽ Predicted MPG: N/A</h2>
+
+  <script>
+    document.getElementById('prediction-form').addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const formData = new FormData(e.target);
+      const jsonData = Object.fromEntries(formData.entries());
+
+      // Convert numerical fields
+      for (let key in jsonData) {
+        if (key !== "Origin" && key !== "Fuel Type") {
+          jsonData[key] = parseFloat(jsonData[key]);
+        }
+      }
+
+      // Encode fuel type
+      const fuelMap = { "Gasoline": 0, "Diesel": 1, "LPG": 2 };
+      jsonData["Fuel Type"] = fuelMap[jsonData["Fuel Type"]];
+
+      const response = await fetch("http://127.0.0.1:5000/predict", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(jsonData)
+      });
+
+      const result = await response.json();
+      if (result.predicted_mpg !== undefined) {
+        document.getElementById("result").textContent = `⛽ Predicted MPG: ${result.predicted_mpg}`;
+      } else {
+        document.getElementById("result").textContent = "⚠ Prediction failed.";
+      }
+    });
+  </script>
+</body>
+</html>
